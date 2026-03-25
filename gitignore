@@ -1,0 +1,19 @@
+# Generated data — contains live malicious indicators, do not commit
+data/
+*.csv
+
+# Generated output files
+charts/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
